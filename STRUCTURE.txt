@@ -1,0 +1,17 @@
+library-management-system/
+├── src/
+│   ├── Main.java                  # Point d'entrée de l'application
+│   ├── Book.java                  # Classe représentant les livres
+│   ├── ActivityStack.java         # Structure Stack (LIFO)
+│   ├── BorrowingHistory.java      # Structure Linked List
+│   ├── Library.java               # Gestion de la bibliothèque (Array)
+│   ├── SortAlgorithms.java        # Algorithmes de tri (Bubble, Quick)
+│   ├── SearchAlgorithms.java      # Algorithmes de recherche
+│   ├── ConsoleUI.java             # Interface utilisateur console
+│   ├── InputValidator.java        # Validation des entrées
+│   └── Formatter.java             # Formatage des messages
+├── resources/
+│
+│   ├── tests_execution.html       # Exemple d'exécution avec tests
+│
+└── README.md                      # Instructions pour exécuter le projet
